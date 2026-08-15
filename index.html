@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio profissional de Romário Rezende, técnico de automação e estudante de Engenharia de Software.">
+  <title>Romário Rezende | Portfólio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header" id="inicio">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a class="logo" href="#inicio" aria-label="Voltar ao início">RR<span>.</span></a>
+      <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#sobre">Sobre mim</a>
+        <a href="#formacao">Formação</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <button class="theme-button" id="themeButton" aria-label="Alternar tema" title="Alternar tema">☾</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Técnico de Automação • Desenvolvedor em formação</p>
+        <h1 id="hero-title">Tecnologia que transforma ideias em <span>soluções reais.</span></h1>
+        <p>Olá, eu sou Romário Rezende. Trabalho com automação industrial e estudo Engenharia de Software, conectando máquinas, sistemas e pessoas.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#portfolio">Ver meus projetos</a>
+          <a class="button secondary" href="#contato">Fale comigo</a>
+        </div>
+        <ul class="quick-info" aria-label="Resumo profissional">
+          <li><strong>Automação</strong><span>Experiência industrial</span></li>
+          <li><strong>Software</strong><span>Aprendizado contínuo</span></li>
+          <li><strong>Minas Gerais</strong><span>Brasil</span></li>
+        </ul>
+      </div>
+      <div class="hero-photo reveal">
+        <img src="assets/perfil.png" alt="Espaço reservado para a foto de Romário Rezende">
+        <div class="status"><span></span> Disponível para novos desafios</div>
+      </div>
+    </section>
+
+    <!-- Seção obrigatória 1: apresentação e hobbies. -->
+    <section class="section alt" id="sobre">
+      <div class="container about-grid">
+        <div class="section-heading reveal">
+          <p class="eyebrow">01 • Sobre mim</p>
+          <h2>Curiosidade, persistência e foco em resultados.</h2>
+        </div>
+        <div class="about-content reveal">
+          <p>Sou técnico de automação e atuo no ambiente industrial, onde precisão, segurança e melhoria contínua fazem parte da rotina. Gosto de entender como cada sistema funciona e transformar problemas complexos em soluções práticas.</p>
+          <p>Também curso Engenharia de Software, ampliando meus conhecimentos em programação e desenvolvimento web. No tempo livre, gosto de tecnologia, jogos, cubo mágico e projetos de casa inteligente.</p>
+          <div class="tags" aria-label="Interesses"><span>Automação industrial</span><span>Programação</span><span>Casa inteligente</span><span>Tecnologia</span><span>Games</span><span>Cubo mágico</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção obrigatória 2: formação, cursos e idioma. -->
+    <section class="section" id="formacao">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">02 • Formação</p>
+          <h2>Conhecimento técnico em constante evolução.</h2>
+          <p>Minha trajetória combina experiência prática na indústria e formação acadêmica em tecnologia.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-card reveal"><span class="year">Em andamento</span><h3>Engenharia de Software</h3><p>UNINTER</p><small>Graduação focada em desenvolvimento, análise de sistemas e fundamentos da computação.</small></article>
+          <article class="timeline-card reveal"><span class="year">Profissional</span><h3>Automação Industrial</h3><p>Experiência técnica</p><small>Atuação com sistemas Siemens, CLPs, IHMs, supervisórios e processos industriais.</small></article>
+          <article class="timeline-card reveal"><span class="year">Cursos e estudos</span><h3>Desenvolvimento Web</h3><p>HTML5, CSS3 e JavaScript</p><small>Criação de interfaces responsivas, acessíveis e com interações no navegador.</small></article>
+          <article class="timeline-card reveal"><span class="year">Idioma</span><h3>Português</h3><p>Nativo</p><small>Comunicação clara em contextos técnicos, acadêmicos e profissionais.</small></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção obrigatória 3: projetos. -->
+    <section class="section alt" id="portfolio">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">03 • Portfólio</p>
+          <h2>Projetos e soluções.</h2>
+          <p>Alguns trabalhos que representam meu aprendizado e minha experiência.</p>
+        </div>
+        <div class="projects">
+          <article class="project-card reveal"><img src="assets/projeto-1.svg" alt="Imagem do projeto de automação industrial"><div class="project-body"><span>Automação</span><h3>Sistema de supervisão industrial</h3><p>Interface para acompanhamento de estados, falhas e comandos de equipamentos industriais.</p><a href="#contato" aria-label="Saber mais sobre o sistema de supervisão">Ver detalhes →</a></div></article>
+          <article class="project-card reveal"><img src="assets/projeto-2.svg" alt="Imagem do projeto de casa inteligente"><div class="project-body"><span>IoT</span><h3>Casa inteligente</h3><p>Integração de dispositivos e automações para iluminação, conforto e segurança residencial.</p><a href="#contato" aria-label="Saber mais sobre o projeto de casa inteligente">Ver detalhes →</a></div></article>
+          <article class="project-card reveal"><img src="assets/projeto-3.svg" alt="Imagem de projeto de desenvolvimento web"><div class="project-body"><span>Web</span><h3>Portfólio responsivo</h3><p>Site desenvolvido do zero com HTML, CSS e JavaScript, adaptado para computador e celular.</p><a href="https://github.com/Romariorfr" target="_blank" rel="noopener noreferrer">Ver no GitHub →</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção obrigatória 4: contato com validação feita em JavaScript. -->
+    <section class="section" id="contato">
+      <div class="container contact-grid">
+        <div class="section-heading reveal"><p class="eyebrow">04 • Contato</p><h2>Vamos conversar?</h2><p>Preencha o formulário. O envio é uma simulação acadêmica e nenhuma informação é transmitida.</p><div class="contact-note"><strong>Localização</strong><span>Minas Gerais, Brasil</span></div></div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="field"><label for="name">Nome</label><input id="name" name="name" type="text" placeholder="Digite seu nome" autocomplete="name"><small class="error" id="nameError"></small></div>
+          <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" placeholder="nome@exemplo.com" autocomplete="email"><small class="error" id="emailError"></small></div>
+          <div class="field"><label for="message">Mensagem</label><textarea id="message" name="message" rows="5" placeholder="Escreva sua mensagem"></textarea><small class="error" id="messageError"></small></div>
+          <button class="button primary" type="submit">Enviar mensagem</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container"><a class="logo" href="#inicio">RR<span>.</span></a><p>Desenvolvido por Romário Rezende • <span id="currentYear"></span></p></div></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
